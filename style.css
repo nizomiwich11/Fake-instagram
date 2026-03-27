@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo-I {
+    width: 30px;
+    height: 30px;
+    background-image:  url('canten/download.jpg');
+    background-size: cover;
+    margin: 20px;
+}
+
+.lupa-part {
+    position: relative;
+    width: fit-content;
+}
+
+.lupa {
+    width: 20px;
+    height: 20px;
+
+
+    position: absolute;
+    top: 2px;
+    left: 2px;
+} 
+
+
+.input-1 {
+    width: 200px;
+    height: 24px;
+    padding-left: 21px;
+}
+
+.logo-like {
+    width: 30px;
+    height: 30px;
+    background-image:  url(canten/free-instagram-like-icon-3507-thumb.png);
+    background-size: cover;
+    margin: 20px;
+}
+
+.boshi {
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    align-items: center;
+    height: 80px;
+    width: 100%;
+    filter: drop-shadow(5px 5px 10px black);
+    height: fit-content;
+
+    position: fixed;
+    top: 0;
+    z-index: 10000000;
+
+}
+
+.boshi-2 {
+    position: sticky;
+    top: 100px;
+    width: 350px;
+    height: fit-content;
+}
+
+
+.p-1 {
+    display: flex;
+    flex-direction: column;
+    margin: 0px;
+    gap: 15px;
+}
+
+.user {
+    display: flex;
+    justify-content: space-between;
+    /* gap: 80px; */
+    align-items: center;
+    margin: 10px;
+}
+
+.user a {
+    color: #0095f6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.user div {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.rasm {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    width: 75%;
+    position: relative;
+    padding-top: 50px;
+    height: 100%;
+}
+
+.prof {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content:left;
+    gap: 10px;
+    height: fit-content;
+    background-color: white;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    height: 100px;
+    width: 800px;
+
+
+    padding-left:15px;
+}
+
+.profiles {
+    background: linear-gradient(yellow, red);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3.5px;
+}
+
+.rasm-2 {
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    cursor: pointer;
+    cursor: wait;
+
+}
+
+.left-part {
+    width: fit-content;
+}
+
+.section-2 {
+    display: end;
+    justify-content: center;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    width: 802px;
+}
+
+.rasm-1 {
+     width: 30px;
+     height: 30px;
+}
+
+.sayt-r {
+    width: 800px;
+    height: 800px;
+}
+
+.p-11 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.p-11 span {
+    /* font-size: 18px; */
+    font-weight: bold;
+}
+
+.logoo-12 {
+    background: linear-gradient(yellow, red);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3.5px;
+}
+
+.logoo-18 {
+    background: linear-gradient(yellow, red);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+}
+
+.class {
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: gray;
+    font-size: 18px;
+}
+
+.wieww {
+    color:  rgba(0, 0, 0, 0.5);
+    margin-left: 10px;
+}
+
+.p-111 {
+    margin-top: 10px;
+    margin-left: 10px;
+    font-weight: bold;
+    font-style: italic;
+    color:  rgba(0, 0, 0, 0.5);
+}
+
+hr {
+  width: 750px;
+  height: 2px;
+  color: rgba(0, 0, 0, 0.5);
+  margin: 0 auto;
+}
+
+.wieww11 {
+    margin-left: 10px;
+    font-style: italic;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.5);
+
+
+    position:  relative;
+    bottom: 10px;
+}
+
+.a-1111 {
+    font-weight: bold;
+    margin-top: 20px;
+    font-style: italic;
+    text-decoration: none;
+    
+
+    position: relative;
+
+    left: 760px;
+    bottom: 10px;
+}
+
+.chat {
+    width: 40px;
+    height: 40px;
+
+    position: relative;
+    right: 2px;
+}
+
+.send {
+    width: 50px;
+    height: 50px;
+
+    position: relative;
+    right: 2px;
+    top: 2px;
+}
+
+.saved {
+    width: 40px;
+    height: 40px;
+
+
+    position: relative;
+    left: 600px;
+}
+
+
+.fdffgfdgdfgdgf {
+    color: rgb(red, green, blue);
+}
